@@ -40,14 +40,18 @@
   </tr>
 </table>
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ygbzyem&show_icons=true&hide_rank=true&cache_seconds=21600&hide=issues,contribs&card_width=380&hide_border=true&bg_color=00000000&title_color=4FB3C4&icon_color=4FB3C4&text_color=8b949e" height="165" alt="GitHub stats">
-  <img src="https://streak-stats.demolab.com?user=Ygbzyem&timezone=Asia/Ho_Chi_Minh&hide_border=true&background=00000000&ring=4FB3C4&fire=4FB3C4&currStreakLabel=4FB3C4&currStreakNum=8b949e&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="165" alt="Contribution streak">
-  <!-- Top languages counts code size, so C++ (robot/ESP32 repos) outweighs Verilog. Remove these comment marks to show it:
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ygbzyem&layout=compact&langs_count=6&hide=css,html&hide_border=true&bg_color=00000000&title_color=4FB3C4&text_color=8b949e" height="165" alt="Top languages">
-  -->
+  <img src="https://streak-stats.demolab.com?user=Ygbzyem&timezone=Asia/Ho_Chi_Minh&hide_border=true&background=00000000&ring=4FB3C4&fire=4FB3C4&currStreakLabel=4FB3C4&currStreakNum=8b949e&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ygbzyem/Ygbzyem/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ygbzyem/Ygbzyem/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ygbzyem/Ygbzyem/output/github-snake-dark.svg">
+  </picture>
 </p>
 
 ### 📌 Featured projects
